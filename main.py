@@ -623,7 +623,7 @@ def main() -> None:
         print(f"  跳过:     {stats.get('skipped', 0)} 篇")
         print(f"  耗时:     {elapsed:.0f} 秒")
         if stats.get("synced", 0) > 0:
-            print(f"  目标文件夹: https://zcn3f5vdfk1f.feishu.cn/drive/folder/{config.feishu.folder_token}")
+            print(f"  目标文件夹: https://your-domain.feishu.cn/drive/folder/{config.feishu.folder_token}")
         return
 
     # ---- 默认模式：完整流程 ----
@@ -647,7 +647,7 @@ def main() -> None:
     print(f"  失败:     {stats.get('failed', 0)} 篇")
     print(f"  跳过:     {stats.get('skipped', 0)} 篇")
     print(f"  耗时:     {elapsed:.0f} 秒")
-    print(f"  目标文件夹: https://zcn3f5vdfk1f.feishu.cn/drive/folder/{config.feishu.folder_token}")
+    print(f"  目标文件夹: https://your-domain.feishu.cn/drive/folder/{config.feishu.folder_token}")
 
 
 if __name__ == "__main__":

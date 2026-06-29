@@ -66,22 +66,13 @@ class FeishuConfig:
 class AudioConfig:
     """音频处理配置"""
     ffmpeg_path: str = field(
-        default_factory=lambda: os.getenv(
-            "FFMPEG_PATH",
-            r"C:\Users\cloudy\Desktop\wiki\video_summary\ffmpeg\ffmpeg-master-latest-win64-gpl-shared\bin\ffmpeg.exe",
-        )
+        default_factory=lambda: os.getenv("FFMPEG_PATH", "")
     )
     whisper_cli_path: str = field(
-        default_factory=lambda: os.getenv(
-            "WHISPER_CLI_PATH",
-            r"C:\Users\cloudy\.trae-cn\whisper.cpp\Release\whisper-cli.exe",
-        )
+        default_factory=lambda: os.getenv("WHISPER_CLI_PATH", "")
     )
     whisper_model_path: str = field(
-        default_factory=lambda: os.getenv(
-            "WHISPER_MODEL_PATH",
-            r"C:\Users\cloudy\.trae-cn\whisper.cpp\models\ggml-base.bin",
-        )
+        default_factory=lambda: os.getenv("WHISPER_MODEL_PATH", "")
     )
 
 

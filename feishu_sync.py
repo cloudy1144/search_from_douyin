@@ -369,7 +369,7 @@ class FeishuSyncer:
                 content_lines.append(f"- {name}：{count} 篇")
             content_lines.append("")
 
-        content_lines.append(f"> 查看知识库：[打开飞书文件夹](https://zcn3f5vdfk1f.feishu.cn/drive/folder/{self.folder_token})\n")
+        content_lines.append(f"> 查看知识库：[打开飞书文件夹](https://your-domain.feishu.cn/drive/folder/{self.folder_token})\n")
 
         message = {
             "msg_type": "interactive",
