@@ -1,0 +1,3 @@
+# 视频转录 → 深度文档 Crew 项目配置
+[tool.crewai]
+type = "crew"

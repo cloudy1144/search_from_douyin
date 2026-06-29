@@ -1,0 +1,36 @@
+# Douyin-to-Feishu sync system dependencies
+
+# HTTP requests
+requests>=2.31.0
+
+# Environment variables
+python-dotenv>=1.0.0
+
+# LangChain + LLM (DeepSeek)
+langchain>=0.0.351
+langchain-core>=0.1.23
+langchain-openai>=0.0.8
+
+# Structured output
+pydantic>=2.0.0
+
+# Progress bar
+tqdm>=4.66.0
+
+# Scheduler
+schedule>=1.2.0
+
+# File lock (anti-race-condition)
+filelock>=3.13.0
+
+# Image OCR (change to easyocr - lighter than paddle)
+easyocr>=1.7.0
+
+# Logging
+colorlog>=6.8.0
+
+# YAML frontmatter parsing (skill offline pipeline)
+PyYAML>=6.0
+
+# Testing
+pytest>=8.0.0
